@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_desc">用于测试自动点击、滑动和输入文字</string>
+</resources>
